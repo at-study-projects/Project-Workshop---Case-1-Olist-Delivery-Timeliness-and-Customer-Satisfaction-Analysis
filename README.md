@@ -28,6 +28,10 @@
 
 В нём собраны предобработка, EDA, проверка трёх гипотез, итоговая регрессия, анализ связи опозданий с оценками покупателей, выводы и рекомендации.
 
+Если GitHub не показывает ноутбук (большие ноутбуки он иногда не отображает), есть запасные варианты:
+- [Olist_final_recom.pdf](Olist_final_recom.pdf): тот же ноутбук со всеми результатами и графиками в PDF, открывается прямо на GitHub;
+- [открыть ноутбук через nbviewer](https://nbviewer.org/github/at-study-projects/Project-Workshop---Case-1-Olist-Delivery-Timeliness-and-Customer-Satisfaction-Analysis/blob/main/Olist_final_recom.ipynb).
+
 ---
 
 ## Структура репозитория
@@ -40,6 +44,7 @@
 | `case_1-h2.ipynb` | гипотеза 2: вес, объём, категория (рабочая версия) |
 | `hip_sellers.ipynb` | гипотеза 3: продавцы (рабочая версия) |
 | `Шаблон проектирования Кейс 1.xlsx` | шаблон проектирования |
+| `Olist_final_recom.pdf` | итоговый ноутбук в PDF (если GitHub не открывает .ipynb) |
 | `requirements.txt` | библиотеки для запуска |
 
 ## Как запустить
